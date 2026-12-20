@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="V.HOANG — Full-stack vibe coder, Hanoi, Vietnam" src="profile/cards/header-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="V.HOANG — Computer Science Student at University of Engineering and Technology - VNU, Hanoi, Vietnam" src="profile/cards/header-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">

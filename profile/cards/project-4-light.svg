@@ -42,7 +42,7 @@ svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consol
   <line x1="30" y1="74" x2="598" y2="74" stroke="#EAD3CC" stroke-width="1" />
   <text class="p-in" x="30" y="108" font-size="15" fill="#7A5E5A" style="animation-delay:0.22s">animated SVG GitHub profile README</text>
   <g class="p-in" style="animation-delay:0.3s">
-    <rect x="30" y="148" width="12" height="12" rx="2.5" fill="#E1141A" />
+    <rect x="30" y="148" width="12" height="12" rx="2.5" fill="#f1e05a" />
     <text x="50" y="159" font-size="13.5" class="bold" fill="#1E0B0C">JavaScript</text>
   </g>
   
