@@ -1,0 +1,173 @@
+{
+  "username": "NguyenVietHoang-25021777",
+  "name": "V.HOANG",
+  "role": "Computer Science Student at University of Engineering and Technology - VNU",
+  "location": "Hanoi, Vietnam",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 0.14,
+      "top": 0.02,
+      "size": 0.66
+    }
+  },
+  "about": [
+    {
+      "message": "build: an online game",
+      "date": "today"
+    },
+    {
+      "message": "learn: database",
+      "date": "this week"
+    },
+    {
+      "message": "ship: online-exam",
+      "date": "last month"
+    },
+    {
+      "message": "init: joined Github",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "C#",
+      "icon": "csharp"
+    },
+    {
+      "name": "Java",
+      "icon": "java"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    }
+  ],
+  "projects": [
+    {
+      "name": "OnlineExam",
+      "repo": "OnlineExam",
+      "url": "https://github.com/NguyenVietHoang-25021777/OnlineExam",
+      "description": "a website for tutoring work",
+      "language": "TypeScript",
+      "tags": [
+        "educational-tool"
+      ]
+    },
+    {
+      "name": "GameProject",
+      "repo": "GameProject",
+      "url": "https://github.com/NguyenVietHoang-25021777/GameProject",
+      "description": "bringing my imagination to life",
+      "language": "C#",
+      "tags": [
+        "online-game",
+        "action-game"
+      ]
+    },
+    {
+      "name": "Auction-App",
+      "repo": "Aution-App",
+      "url": "https://github.com/NguyenVietHoang-25021777/Aution-App",
+      "description": "a big project at university",
+      "language": "Java",
+      "tags": [
+        "auction-app",
+        "biding"
+      ]
+    },
+    {
+      "name": "NguyenVietHoang-25021777",
+      "repo": "NguyenVietHoang-25021777",
+      "url": "https://github.com/NguyenVietHoang-25021777/NguyenVietHoang-25021777",
+      "description": "animated SVG GitHub profile README",
+      "language": "JavaScript",
+      "tags": [
+        "svg",
+        "github-profile"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "handle": "nguyenviethoang474",
+      "url": "mailto:nguyenviethoang474@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@NguyenVietHoang-25021777",
+      "url": "https://github.com/NguyenVietHoang-25021777",
+      "icon": "github"
+    },
+    {
+      "label": "Repos",
+      "handle": "public projects",
+      "url": "https://github.com/NguyenVietHoang-25021777?tab=repositories",
+      "icon": "repo"
+    },
+    {
+      "label": "Stars",
+      "handle": "saved repos",
+      "url": "https://github.com/NguyenVietHoang-25021777?tab=stars",
+      "icon": "star"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

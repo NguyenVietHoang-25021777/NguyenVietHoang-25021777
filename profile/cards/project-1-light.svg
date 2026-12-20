@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="196" viewBox="0 0 630 196" role="img" aria-label="OnlineExam — a website for tutoring work">
+  <title>OnlineExam — a website for tutoring work</title>
+  <style><![CDATA[
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; src: url('data:font/woff2;base64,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') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; src: url('data:font/woff2;base64,d09GMgABAAAAAAYsABAAAAAAC5gAAAXRAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVEwAgQwRCAqKWIg5CyoAATYCJANQBCAFhCYHIAwHGzUJUZQw0k6yrwd4Q0z9GaICDFWU2ESojWqLT6ief3trRxx0QmN4a/WpegarRiIpeL505vsriLVrHwGXAeaOKyApXexJURFOD3g4fQjZh9/fe+6oTCI9SL9ODUxlIS0ulvHwdnt315ISjqAFGBwFdHHgbYEkLabAAv39D8ALu6iv87+wbOJcN+GRJs1mUVwiI8im0rVWPfj/Kfe+LxRmkgLQBGCib7dv7zD174+V/rdRtAIZQItruLOUEVdtB3SC5ZGJhwVUwHCLcw6QUsCBrVB3/7IICAMAxSFChGaIiAgRLwGRpA4hQMtRjyyb++coYQP+C0CA1mJVHub45kZ7BqqArKd7zcrMzGSOjaSZrIYSIA7YAIQqLkXWw+08Pa+TA3XmCjBq3F42jKb+gIKnkhW7jpwB9hgiLn/+IbuS9Bcgzxc1qVtQoFBDRYEUG5WMOETJI8CvMyeSeESKAhahUkIO6jCkV51QFVA/gAdLjprWAhfLGiDLQ/NpQxw5R2PxZAaLwxOHgIlneA1Fe7haIRTwOfUftFlMWsKTEBKKR0lxcgWQCvJCDUAG2AtCkZ6qgrrVn/T1Kcaku4irDuWavCyujq9IkxZMS3Z4w8aJEOZsC6KP18QKftdN7L2K8p8rU2N3h9Slo0dgPnGlIuO/BkgFU9tUSq3nnqLxLQt+X+sULpW3jnG0RND2lCenZIwEW+TJ0KQXQWnR1f791NiTiI42+GfVGiS57U0bomhie76xp2AyVyEMkuds7yx52PpMM4CxtESUIUKpXofYfmsMxmnDFcGd0miTyZjkKm0FuY6mGhpfR3A7/YctUzi1gPpVW+roJ5V6CqJjd6JX/RA1Bb6/TwufJxJ9gtHUiLBW/k0+2qxbHvU+kjo0lh7OY2+49MdoWv9wSkhoeByP+37I3P6UPYunqF0nEvQm1uJ3Tn/92a1PpHOkH+eWgZ43VMBmCU52TmYJadjNPXVDdrRHqf9QLjJDdpggRLAdcgMDb5RuYhUjqA44mFqYnfeXLlYGS4ZKxBQG2plHp5m4ZVXnQPRGvQJkEqur2ZIVJhUmEV0QbGcdl43g7dKekn+vJw3+vCl0pE9gdnhyp5G2jYFOsF8Vm4ij41NLUsJKKxPErWwj3VViiRPRc27XfGsv9wFDb6iELROcupwt4yfl+grVWVQhp5tnbDqIutGQqXGebi1VSLNA3xsqEosExy7HTumE3VzTNu8mOVjLqspc1ya7WgBPQsRcFC1jzMxqLSV+CaNXn60dLlTaWl0NDW0BegYBZHdtlYG2oqriYiHgsjQvCUpdu46+sbttgOp5dEo9ZO3tOJc3KVcnJdkrPxk1KV8rJZXr3A7GlFVlqsq7+Hm7BiZkR2fWxpgSI0N3HAE+R15Bt/zRH2yvGpxcmDDgoB8XiCxctrdzPlKgbdEXSxiH4y4cbmwUgbpQBMSVlWUq+UfWb+QXmZqbqN2sRDKNTTxJBGSMiwj3FR4oHBjbNHa36nJNCxosBPUeuQ3ONrKt+mK640Od0tabDOoG++IGaz62w1Nk8wfh4JHRN3/9torSZULYuEt7UBAv3cK+qTrQ3FFR2dEMvw2qDA9wSU5ad2QPMBpQdVZS/hABVJv9M/exP08I+hrKt14Abl86dFtb3brw6X/+f76alf831t0AAqbWqaZjSP8SFwCFqpSipiOqhQjwAEswBAu8m7QPyAHG+0Ic6IF6TZMLuGVkF/cs5ChX19UsChhRFuk8oNODlS5y/NKVkE66pc0d3VaGojuybNJcJVr5BMLS6C4hnfR4wvTXTKAMTGTS0Qw7PDSNjHWFJxNJPLt4nlUOmszgOmAymAasMmk4l3gOlwz+VrNRg0aNGOF0NIeE5sm0Kz1n16o5jXp39vInrjFZYs5X1A+zDLehZucn4OfwwNAxJ6woeCzvRit8HonJobJ0y1Q6G1tcs4YMEcnY3/MxBrFMuiEN8x36YqZHvkqx/xkFRPvJFM++AAA=') format('woff2'); }
+svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.bold { font-weight: 700; }
+.sq { transform-box: fill-box; transform-origin: center; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .p-dot { animation: dotPop 11s ease-out infinite backwards; }
+  .p-in { animation: cardIn 11s ease-out infinite backwards; }
+}
+@keyframes dotPop {
+  0%, 1% { opacity: 0; transform: scale(0.25); }
+  7%, 82% { opacity: 1; transform: scale(1); }
+  88%, 100% { opacity: 0; transform: scale(0.25); }
+}
+@keyframes cardIn {
+  0%, 2% { opacity: 0; transform: translateY(6px); }
+  10%, 82% { opacity: 1; transform: translateY(0); }
+  89%, 100% { opacity: 0; transform: translateY(4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+  ]]></style>
+  <rect x="1" y="1" width="628" height="194" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
+
+  <rect class="sq p-dot" x="508" y="28" width="10" height="10" rx="2" fill="#F7C6BF" style="animation-delay:0.00s" />
+  <rect class="sq p-dot" x="523" y="28" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.06s" />
+  <rect class="sq p-dot" x="538" y="28" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.12s" />
+  <rect class="sq p-dot" x="553" y="28" width="10" height="10" rx="2" fill="#9A0B10" style="animation-delay:0.18s" />
+  <rect class="sq p-dot" x="568" y="28" width="10" height="10" rx="2" fill="#F7C6BF" style="animation-delay:0.24s" />
+  <rect class="sq p-dot" x="583" y="28" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.30s" />
+  <g class="p-in" style="animation-delay:0.1s">
+    <rect x="30" y="26" width="32" height="32" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1.2" />
+    <g transform="translate(36, 32) scale(0.8333)" fill="none" stroke="#E1141A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 3v18M11.5 8h5M11.5 12h4" /></g>
+    <text x="74" y="48" font-size="20" class="bold" fill="#1E0B0C">OnlineExam</text>
+  </g>
+  <line x1="30" y1="74" x2="598" y2="74" stroke="#EAD3CC" stroke-width="1" />
+  <text class="p-in" x="30" y="108" font-size="15" fill="#7A5E5A" style="animation-delay:0.22s">a website for tutoring work</text>
+  <g class="p-in" style="animation-delay:0.3s">
+    <rect x="30" y="148" width="12" height="12" rx="2.5" fill="#E1141A" />
+    <text x="50" y="159" font-size="13.5" class="bold" fill="#1E0B0C">TypeScript</text>
+  </g>
+  
+    <g class="p-in" style="animation-delay:0.35s">
+      <rect x="450.8" y="142" width="147.2" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
+      <text x="524.4" y="158" font-size="11.5" text-anchor="middle" fill="#7A5E5A">#educational-tool</text>
+    </g>
+</svg>

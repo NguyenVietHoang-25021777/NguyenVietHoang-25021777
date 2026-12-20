@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="196" viewBox="0 0 630 196" role="img" aria-label="Auction-App — a big project at university">
+  <title>Auction-App — a big project at university</title>
+  <style><![CDATA[
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; src: url('data:font/woff2;base64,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') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; src: url('data:font/woff2;base64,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') format('woff2'); }
+svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.bold { font-weight: 700; }
+.sq { transform-box: fill-box; transform-origin: center; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .p-dot { animation: dotPop 11s ease-out infinite backwards; }
+  .p-in { animation: cardIn 11s ease-out infinite backwards; }
+}
+@keyframes dotPop {
+  0%, 1% { opacity: 0; transform: scale(0.25); }
+  7%, 82% { opacity: 1; transform: scale(1); }
+  88%, 100% { opacity: 0; transform: scale(0.25); }
+}
+@keyframes cardIn {
+  0%, 2% { opacity: 0; transform: translateY(6px); }
+  10%, 82% { opacity: 1; transform: translateY(0); }
+  89%, 100% { opacity: 0; transform: translateY(4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+  ]]></style>
+  <rect x="1" y="1" width="628" height="194" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
+
+  <rect class="sq p-dot" x="508" y="28" width="10" height="10" rx="2" fill="#F7C6BF" style="animation-delay:0.24s" />
+  <rect class="sq p-dot" x="523" y="28" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.30s" />
+  <rect class="sq p-dot" x="538" y="28" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.36s" />
+  <rect class="sq p-dot" x="553" y="28" width="10" height="10" rx="2" fill="#9A0B10" style="animation-delay:0.42s" />
+  <rect class="sq p-dot" x="568" y="28" width="10" height="10" rx="2" fill="#F7C6BF" style="animation-delay:0.48s" />
+  <rect class="sq p-dot" x="583" y="28" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.54s" />
+  <g class="p-in" style="animation-delay:0.1s">
+    <rect x="30" y="26" width="32" height="32" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1.2" />
+    <g transform="translate(36, 32) scale(0.8333)" fill="none" stroke="#E1141A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 3v18M11.5 8h5M11.5 12h4" /></g>
+    <text x="74" y="48" font-size="20" class="bold" fill="#1E0B0C">Auction-App</text>
+  </g>
+  <line x1="30" y1="74" x2="598" y2="74" stroke="#EAD3CC" stroke-width="1" />
+  <text class="p-in" x="30" y="108" font-size="15" fill="#7A5E5A" style="animation-delay:0.22s">a big project at university</text>
+  <g class="p-in" style="animation-delay:0.3s">
+    <rect x="30" y="148" width="12" height="12" rx="2.5" fill="#E1141A" />
+    <text x="50" y="159" font-size="13.5" class="bold" fill="#1E0B0C">Java</text>
+  </g>
+  
+    <g class="p-in" style="animation-delay:0.45s">
+      <rect x="532" y="142" width="66" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
+      <text x="565" y="158" font-size="11.5" text-anchor="middle" fill="#7A5E5A">#bids</text>
+    </g>
+
+    <g class="p-in" style="animation-delay:0.35s">
+      <rect x="414.8" y="142" width="109.19999999999999" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
+      <text x="469.4" y="158" font-size="11.5" text-anchor="middle" fill="#7A5E5A">#auction-app</text>
+    </g>
+</svg>
